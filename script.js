@@ -1,7 +1,5 @@
 /*
   ASCII Christmas Tree
-  Made by @coding.stella
-  © 2026 Coding Stella. All rights reserved.
 */
 
 const cv = document.getElementById("scene");
